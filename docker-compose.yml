@@ -1,0 +1,9 @@
+services:
+  mirror:
+    build: build
+    restart: always
+    volumes:
+      - ./mirror:/mnt/mirror
+
+volumes:
+  mirror:
